@@ -1,4 +1,4 @@
-# Caso: Participantes en una Maraton
+# Caso: Participantes en una maratón
 
 ## Descripcion general
 
